@@ -7,8 +7,8 @@ export default defineConfig({
       name: 'The Last Ferry',
       shortName: 'Wake',
       description: 'Run a ferry that cannot carry everyone.',
-      bar: '#006875',
-      paper: '#faf9f5',
+      bar: '#0a535b',
+      paper: '#ecf3ee',
     }),
   ],
 })

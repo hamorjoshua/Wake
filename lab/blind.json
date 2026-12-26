@@ -1,0 +1,392 @@
+{
+  "tag": "blind",
+  "variant": "coast",
+  "level": "22",
+  "block": 41,
+  "n": 10,
+  "switchAt": 0,
+  "omit": -1,
+  "games": 420,
+  "wdl": [
+    214,
+    9,
+    197
+  ],
+  "points": 52,
+  "ci": 4.9,
+  "first": [
+    208,
+    9,
+    203
+  ],
+  "byPair": [
+    {
+      "name": "Keepers + Wreckers",
+      "wdl": [
+        51,
+        6,
+        83
+      ]
+    },
+    {
+      "name": "Keepers + Salvors",
+      "wdl": [
+        85,
+        2,
+        53
+      ]
+    },
+    {
+      "name": "Keepers + Drowned",
+      "wdl": [
+        71,
+        2,
+        67
+      ]
+    },
+    {
+      "name": "Wreckers + Salvors",
+      "wdl": [
+        68,
+        5,
+        67
+      ]
+    },
+    {
+      "name": "Wreckers + Drowned",
+      "wdl": [
+        69,
+        2,
+        69
+      ]
+    },
+    {
+      "name": "Salvors + Drowned",
+      "wdl": [
+        67,
+        1,
+        72
+      ]
+    }
+  ],
+  "rounds": 10.49,
+  "actionsPerGame": 90.1,
+  "decisions": 81.98,
+  "changes": 1.88,
+  "trailing": 390,
+  "comebacks": 132,
+  "dry": 1429,
+  "late": 17259,
+  "returns": 0,
+  "immediate": 0,
+  "actions": {
+    "pass": 11275,
+    "piece": 16860,
+    "hail": 7271,
+    "burn": 2438
+  },
+  "stats": {
+    "enemyTargets": 4769
+  },
+  "usage": [
+    {
+      "name": "Lantern",
+      "uses": {
+        "traffic": 908,
+        "burn": 9
+      },
+      "offered": 1847,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Lamp",
+      "uses": {
+        "traffic": 856,
+        "burn": 23
+      },
+      "offered": 2116,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Lifeboat",
+      "uses": {
+        "neutral far": 168,
+        "rival far": 336,
+        "rival near": 358,
+        "burn": 10,
+        "neutral near": 39,
+        "own near": 2,
+        "own far": 2
+      },
+      "offered": 1517,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Pilot",
+      "uses": {
+        "burn": 159,
+        "own near": 387,
+        "neutral near": 149,
+        "rival near": 17,
+        "own far": 109,
+        "rival far": 3,
+        "neutral far": 32
+      },
+      "offered": 3299,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Muster",
+      "uses": {
+        "burn": 290,
+        "traffic": 450
+      },
+      "offered": 6894,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Harbour Day",
+      "uses": {
+        "coast": 676,
+        "burn": 140
+      },
+      "offered": 2123,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Murk",
+      "uses": {
+        "traffic": 865,
+        "empty lane": 2,
+        "burn": 12
+      },
+      "offered": 1580,
+      "wins": 188,
+      "sets": 420
+    },
+    {
+      "name": "False Light",
+      "uses": {
+        "rival far": 335,
+        "rival near": 397,
+        "neutral far": 115,
+        "own near": 5,
+        "burn": 19,
+        "neutral near": 36,
+        "own far": 3
+      },
+      "offered": 1819,
+      "wins": 188,
+      "sets": 420
+    },
+    {
+      "name": "Douse",
+      "uses": {
+        "traffic": 164,
+        "empty lane": 43,
+        "burn": 406
+      },
+      "offered": 3261,
+      "wins": 188,
+      "sets": 420
+    },
+    {
+      "name": "Press Gang",
+      "uses": {
+        "rival far": 251,
+        "neutral far": 289,
+        "rival near": 242,
+        "own far": 5,
+        "neutral near": 66,
+        "burn": 19,
+        "own near": 5
+      },
+      "offered": 1854,
+      "wins": 188,
+      "sets": 420
+    },
+    {
+      "name": "Storm",
+      "uses": {
+        "coast": 373,
+        "burn": 256
+      },
+      "offered": 7072,
+      "wins": 188,
+      "sets": 420
+    },
+    {
+      "name": "Mutiny",
+      "uses": {
+        "rival far": 200,
+        "neutral far": 327,
+        "rival near": 227,
+        "neutral near": 86,
+        "own near": 8,
+        "own far": 4,
+        "burn": 8
+      },
+      "offered": 1408,
+      "wins": 188,
+      "sets": 420
+    },
+    {
+      "name": "Grapple",
+      "uses": {
+        "empty lane": 213,
+        "traffic": 423,
+        "burn": 169
+      },
+      "offered": 1028,
+      "wins": 220,
+      "sets": 420
+    },
+    {
+      "name": "Overload",
+      "uses": {
+        "rival far": 270,
+        "neutral near": 64,
+        "rival near": 196,
+        "neutral far": 285,
+        "burn": 41,
+        "own near": 8,
+        "own far": 2
+      },
+      "offered": 2127,
+      "wins": 220,
+      "sets": 420
+    },
+    {
+      "name": "Skim",
+      "uses": {
+        "rival far": 152,
+        "neutral far": 307,
+        "rival near": 162,
+        "own near": 71,
+        "neutral near": 79,
+        "own far": 51
+      },
+      "offered": 1389,
+      "wins": 220,
+      "sets": 420
+    },
+    {
+      "name": "Tow",
+      "uses": {
+        "burn": 203,
+        "rival near": 187,
+        "neutral far": 150,
+        "rival far": 125,
+        "neutral near": 19,
+        "own far": 3,
+        "own near": 2
+      },
+      "offered": 1341,
+      "wins": 220,
+      "sets": 420
+    },
+    {
+      "name": "Auction",
+      "uses": {
+        "coast": 566,
+        "burn": 134
+      },
+      "offered": 4593,
+      "wins": 220,
+      "sets": 420
+    },
+    {
+      "name": "Anchor",
+      "uses": {
+        "neutral far": 90,
+        "neutral near": 79,
+        "rival far": 236,
+        "rival near": 397,
+        "own near": 35,
+        "burn": 8,
+        "own far": 4
+      },
+      "offered": 1589,
+      "wins": 220,
+      "sets": 420
+    },
+    {
+      "name": "Toll",
+      "uses": {
+        "traffic": 405,
+        "burn": 223,
+        "empty lane": 66
+      },
+      "offered": 6374,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Haunt",
+      "uses": {
+        "rival far": 238,
+        "neutral far": 250,
+        "rival near": 219,
+        "neutral near": 90,
+        "burn": 10,
+        "own far": 2,
+        "own near": 9
+      },
+      "offered": 1668,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Tithe",
+      "uses": {
+        "coast": 546,
+        "burn": 150
+      },
+      "offered": 2014,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Ferryman",
+      "uses": {
+        "coast": 655,
+        "burn": 97
+      },
+      "offered": 951,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Ghost Ship",
+      "uses": {
+        "traffic": 601,
+        "empty lane": 231,
+        "burn": 38
+      },
+      "offered": 2724,
+      "wins": 207,
+      "sets": 420
+    },
+    {
+      "name": "Siren",
+      "uses": {
+        "rival far": 266,
+        "neutral far": 218,
+        "rival near": 269,
+        "neutral near": 58,
+        "own near": 14,
+        "own far": 7,
+        "burn": 14
+      },
+      "offered": 1744,
+      "wins": 207,
+      "sets": 420
+    }
+  ]
+}

@@ -1,7 +1,424 @@
-/* The game's own styles. src/frame/README.md lists what the frame already takes care of. */
-h1 {
-  margin: 0;
-  padding: 12px 16px;
-  font: 600 20px/1.2 system-ui, sans-serif;
+:root {
+  --ink: #29242a;
+  --muted: #5c575c;
+  --edge: color-mix(in srgb, var(--bar) 22%, white);
+  --light: color-mix(in srgb, var(--bar) 8%, white);
+  --you: #006956;
+  --them: #a14120;
+  font:
+    15px/1.42 system-ui,
+    sans-serif;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+button {
+  font:
+    600 14px/1.26 system-ui,
+    sans-serif;
+  color: var(--ink);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px;
+  min-height: 44px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+button:focus-visible {
+  outline: 3px solid #b9691f;
+  outline-offset: -3px;
+}
+button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+button:active:enabled {
+  filter: brightness(0.91);
+}
+button.primary {
+  background: var(--bar);
   color: #fff;
+  border-color: var(--bar);
+}
+button.chosen {
+  border-color: var(--bar);
+  background: var(--light);
+  box-shadow: inset 0 0 0 1px var(--bar);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.05;
+  color: var(--bar);
+}
+h1 {
+  font-size: clamp(32px, 9vw, 46px);
+  letter-spacing: -0.04em;
+}
+h2 {
+  font-size: 24px;
+}
+h3 {
+  font-size: 20px;
+  margin-top: 8px;
+}
+small,
+.note,
+.public {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.38;
+  font-weight: 500;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+main {
+  container-type: size;
+}
+.bar,
+.lobby,
+.tools,
+.page,
+.note {
+  max-width: 540px;
+  margin: auto;
+}
+.bar,
+.tools,
+.split,
+.levels,
+.dialog-top,
+.card-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+.bar,
+.tools {
+  padding: 3px 9px;
+  color: white;
+}
+.bar button {
+  background: transparent;
+  border-color: transparent;
+  color: inherit;
+}
+.bar b {
+  font-size: 15px;
+}
+.tools {
+  border-top: 1px solid var(--edge);
+  color: var(--bar);
+  min-height: 53px;
+  justify-content: center;
+}
+.tools button,
+.levels button {
+  flex: 1;
+}
+.note {
+  text-align: center;
+  padding: 8px;
+}
+.lobby,
+.page,
+.modal-body {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px 24px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.lobby {
+  padding-top: clamp(14px, 4cqh, 42px);
+  gap: 13px;
+}
+.lobby h1 + p {
+  font-size: 18px;
+  font-family: Georgia, serif;
+}
+.lobby button.full {
+  min-height: 49px;
+  font-size: 16px;
+}
+.pair-grid,
+.hand,
+.scores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.pair-grid button {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+.pair-grid button.chosen:after {
+  content: '✓';
+  float: right;
+  color: var(--bar);
+}
+.pair-info {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+}
+.link {
+  color: var(--bar);
+  background: none;
+  padding: 5px 0 5px 5px;
+  border: 0;
+  font-size: 13px;
+}
+.full {
+  width: 100%;
+}
+.caption,
+.tip {
+  color: var(--bar);
+  font-size: 11px;
+  font-weight: 740;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.page {
+  gap: 8px;
+  padding: 10px 12px 18px;
+}
+.scores > div {
+  padding: 8px;
+  background: white;
+  border: 1px solid var(--edge);
+  border-top: 3px solid var(--you);
+  border-radius: 7px;
+}
+.scores > div + div {
+  border-top-color: var(--them);
+}
+.scores .split {
+  font-size: 14px;
+  gap: 2px;
+}
+.scores b small {
+  font-size: 11px;
+}
+.scores > div > .split b + b {
+  font-size: 13px;
+}
+.feedback,
+.warning {
+  background: var(--light);
+  border-left: 3px solid var(--bar);
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.42;
+}
+.warning {
+  color: #862f0d;
+}
+.tip {
+  font-size: 11px;
+  margin-top: 3px;
+}
+.page > .split:has(.link) {
+  margin-block: -6px;
+}
+.card small {
+  display: block;
+  margin-top: 4px;
+}
+.yours {
+  --side: var(--you);
+}
+.theirs {
+  --side: var(--them);
+}
+.yours b,
+.theirs b {
+  color: var(--side);
+}
+.lanes [data-op='target'] {
+  background: #fff4d6;
+  outline: 2px solid #995d18;
+  outline-offset: -2px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 10px;
+  text-align: left;
+}
+.card small {
+  font-size: 12px;
+  font-weight: 450;
+}
+.card-line {
+  gap: 5px;
+}
+.card strong {
+  border-radius: 5px;
+  min-width: 21px;
+  text-align: center;
+  padding: 2px;
+  background: var(--bar);
+  color: #fff;
+}
+.card.dim {
+  background: transparent;
+  border-style: dashed;
+}
+.card.dim strong {
+  background: var(--muted);
+}
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+}
+.lane {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: #dfeaec;
+  border-radius: 7px;
+  padding: 0 0 3px;
+}
+.lane button {
+  width: 100%;
+  padding: 6px 1px;
+  font-size: 13px;
+  display: grid;
+  gap: 1px;
+}
+.sea {
+  background: var(--light);
+}
+.sea b {
+  font-size: 15px;
+  color: var(--bar);
+}
+.lane .ship {
+  border-top: 3px solid var(--side, #9b9382);
+  gap: 2px;
+}
+.ship strong {
+  font-size: 12px;
+  color: var(--you);
+}
+.ship .danger {
+  color: #a73618;
+}
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 20px 0;
+}
+dialog {
+  width: min(470px, 100%);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: var(--paper);
+  padding: 0;
+  color: var(--ink);
+}
+dialog::backdrop {
+  background: #1421277d;
+}
+.dialog-top {
+  padding: 7px 12px;
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  border-bottom: 1px solid var(--edge);
+}
+.modal-body {
+  font-size: 14px;
+  gap: 9px;
+}
+.event {
+  font-size: 13px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--edge);
+}
+@container (max-height:680px) {
+  .page,
+  .lobby {
+    gap: 7px;
+    padding: 9px 11px 15px;
+  }
+  .card,
+  .pair-grid button,
+  .scores > div {
+    padding: 7px;
+  }
+  .feedback {
+    padding: 6px 8px;
+  }
+  .lobby h1 + p {
+    font-size: 16px;
+  }
+  .pair-info {
+    font-size: 12px;
+  }
+  .lobby button.full {
+    min-height: 44px;
+  }
+  .lane button {
+    padding: 4px 1px;
+  }
+}
+@media (max-width: 368px) {
+  .lobby,
+  .page {
+    padding-inline: 8px;
+    gap: 6px;
+  }
+  .scores > div {
+    padding: 6px;
+  }
+  .lane small {
+    font-size: 11px;
+  }
+  .lane button,
+  .ship strong,
+  .scores > div > .split b + b {
+    font-size: 11px;
+  }
+  .scores .split {
+    font-size: 12px;
+  }
+  .caption {
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+  .hand,
+  .pair-grid,
+  .scores {
+    gap: 5px;
+  }
+  .pair-grid button {
+    font-size: 13px;
+  }
+  .card {
+    padding: 6px;
+  }
+  .card b {
+    font-size: 13px;
+  }
+  .lobby h1 {
+    font-size: 30px;
+  }
 }

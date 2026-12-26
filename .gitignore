@@ -1,3 +1,11 @@
 dist/
 node_modules/
 .DS_Store
+
+# Keep the reference traces. Recreate the other runs with lab/reproduce.sh.
+lab/*.txt
+lab/*.ndjson
+lab/*.json
+!lab/base.txt
+!lab/blind.txt
+!lab/blind.json

@@ -1,5 +1,7 @@
 # Wake · Lee Shore
 
+> The first proposal is preserved here. See [current rules](RULES.md) and [trial results](LAB.md) for what changed.
+
 **Claim.** No ship belongs to anyone. The last crew to touch it collects the money.
 
 Two rival crews work a wrecking coast. You can make more money from a disaster than a rescue, provided you can still reach the rocks afterwards.

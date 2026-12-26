@@ -7,8 +7,8 @@ export default defineConfig({
       name: 'Lee Shore',
       shortName: 'Wake',
       description: 'No ship belongs to anyone. The last crew to touch it collects the money.',
-      bar: '#006875',
-      paper: '#faf9f5',
+      bar: '#133f4a',
+      paper: '#f3f7f7',
     }),
   ],
 })

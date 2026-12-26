@@ -1,6 +1,6 @@
 # Wake · First experiments
 
-[Read the design brief](DESIGN.md)
+[Read the initial brief](DESIGN.md) · [Current rules](RULES.md) · [Results and revision history](LAB.md)
 
 ## Vocabulary
 
@@ -61,3 +61,5 @@ Rebuild the guide’s version nine before adding the mixing price. Test a wreck 
 | Version | Change | Reason | Evidence | Next |
 | --- | --- | --- | --- | --- |
 | 0 | Propose the rule “No ship belongs to anyone. The last crew to touch it collects the money.” | Test whether the same piece changes value with the rival’s options. | Desk review only. No game trials yet. | Which reply could still take that four-coin ship away from you? |
+| 1 | Implement the first deal and matched tests | Measure the cost of the defining restriction | [Baseline transcript](lab/base.txt) | Revise one rule at a time |
+| 2 | Select the phone rules | Test with unseen deals | [Results](LAB.md) and [transcript](lab/blind.txt) | Watch a human play without coaching |

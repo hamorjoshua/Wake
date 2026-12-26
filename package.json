@@ -1,0 +1,22 @@
+{
+  "name": "wake",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "check": "tsc",
+    "test": "node --test",
+    "build": "npm run check && vite build",
+    "preview": "vite preview --host",
+    "frame": "node src/frame/tools.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}

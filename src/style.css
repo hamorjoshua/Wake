@@ -1,0 +1,7 @@
+/* The game's own styles. src/frame/README.md lists what the frame already takes care of. */
+h1 {
+  margin: 0;
+  padding: 12px 16px;
+  font: 600 20px/1.2 system-ui, sans-serif;
+  color: #fff;
+}

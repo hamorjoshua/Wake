@@ -1,36 +1,18 @@
-# Wake
+# Wake · Lee Shore
 
-The Last Ferry
+No ship belongs to anyone. The last crew to touch it collects the money.
 
-Evacuate six islands before the tide turns. Choose two parties at each dock to staff the refuge.
+**Design review** · [Read the brief and six sample pieces](DESIGN.md) · [Inspect the vocabulary and first experiments](RESEARCH.md)
 
-## Playing
+This branch starts a new solo phone game. Running the app shows the original installation and screen checks. There is no game engine or opponent on this branch yet.
 
-### Fill the refuge
+## What carries forward
 
-Bring at least the required number of medics, builders and pilots to safety by the sixth crossing. Count people, not parties. Extra workers cannot fill another role.
+The [phone framework](src/frame/README.md) supports installation, safe areas, offline play and updates. The original scaffold comes from [`5a0b18f`](https://github.com/hamorjoshua/Wake/tree/5a0b18fc8ae5924c553bacf638880ec5bafc0be6). The [previous game at the branch point](https://github.com/hamorjoshua/Wake/tree/5a8f98d8a628ece4a8aaee323f9e92259b97abe6) keeps its own rules, artwork, cases, tests and progress format. Give the new game a fresh storage key and leave previous saves alone.
 
-### Leave no party split
+This branch is for design review. Merging it by itself would publish the framework check in place of the live game.
 
-Take exactly two of the four parties at each dock. Each person needs one seat. Tap a pair to sail at once. The other two parties stay behind and the ferry never returns.
-
-### Tow a skiff
-
-Any number of pilots aboard adds one seat to the next crossing only. Base capacity depends on the tide. Open Tide log to read all six manifests before committing.
-
-Start with **Guided game** for a complete worked example. **Practice endings** gives you two shorter positions with undo. **Choose a case** opens 36 challenges with separate saves. Challenge moves commit immediately and cannot be undone. Retrying keeps earlier wins.
-
-The game records progress under `wake:edition-v` in the current browser. If storage is blocked, progress lasts for the open tab. **Playtest record** exports up to 100 ended or restarted attempts as Edition V JSON, including any optional ratings. Guided and practice games stay out of the export. Nothing is sent to a server.
-
-## Crosscurrents
-
-Check the next dock below the pairs. It lists the combinations a pilot would unlock by towing a skiff. The voyage journal also lists both parties left ashore at each stop.
-
-The casebook recommends twelve introductory cases, then twelve new challenges numbered 25–36. **More cases** keeps the rest of the original puzzles. Existing challenge numbers, saved moves, ratings and wins carry forward.
-
-[Balance trials and reproduction instructions](audit/README.md) include solutions. To share a first playtest, send only the game.
-
-## Running it
+## Running the frame
 
 Node 22.18 or newer.
 
@@ -41,10 +23,3 @@ Node 22.18 or newer.
 | `npm test` | Runs the tests |
 | `npm run build` | Checks the types and builds into `dist/` |
 | `npm run preview` | Serves that build, offline parts included |
-
-Anything merged into `main` is tested, built and published at <https://hamorjoshua.github.io/Wake/>.
-
-## Checking a build
-
-1. Serve the production build with `npm run preview` and open it on localhost. Service workers also work over HTTPS. Wait for the first installation.
-2. Start the guide, reload partway through and complete it. Try undo in practice. A practice win should leave the challenge count unchanged.

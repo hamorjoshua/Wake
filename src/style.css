@@ -163,7 +163,7 @@ small {
   aspect-ratio: 1.76;
   background:
     linear-gradient(transparent 82%, var(--paper)),
-    url(./scene.svg) center/cover;
+    url(./art/cover.webp) center/cover;
   border-radius: 0 0 20px 20px;
 }
 .intro {
@@ -240,7 +240,7 @@ small {
   position: relative;
   background:
     linear-gradient(90deg, var(--bar) 30%, transparent 80%),
-    url(./scene.svg) right 42% / 68% auto no-repeat,
+    url(./art/cover.webp) right 42% / 68% auto no-repeat,
     var(--bar);
   border-radius: 14px;
   padding: 11px 15px 13px;
@@ -479,7 +479,7 @@ th {
     align-items: center;
     gap: 13px;
     padding: 10px 11px 13px;
-    background-image: linear-gradient(90deg, var(--bar) 55%, transparent 92%), url(./scene.svg);
+    background-image: linear-gradient(90deg, var(--bar) 55%, transparent 92%), url(./art/cover.webp);
   }
   .mast h1 {
     font-size: 24px;

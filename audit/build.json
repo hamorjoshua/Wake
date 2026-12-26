@@ -1,0 +1,1842 @@
+{
+  "seed": 172902,
+  "attempts": 1454,
+  "rows": [
+    {
+      "c": {
+        "needs": [
+          5,
+          14,
+          5
+        ],
+        "docks": [
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        5,
+        3,
+        1,
+        4,
+        2,
+        0
+      ],
+      "openings": 2,
+      "plans": 8,
+      "cutoff": 4,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 1
+    },
+    {
+      "c": {
+        "needs": [
+          14,
+          10,
+          7
+        ],
+        "docks": [
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        2,
+        5,
+        4,
+        0,
+        4,
+        0
+      ],
+      "openings": 3,
+      "plans": 18,
+      "cutoff": 4,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 5
+    },
+    {
+      "c": {
+        "needs": [
+          5,
+          12,
+          12
+        ],
+        "docks": [
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        0,
+        3,
+        4,
+        1,
+        5,
+        4
+      ],
+      "openings": 2,
+      "plans": 9,
+      "cutoff": 5,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 9
+    },
+    {
+      "c": {
+        "needs": [
+          9,
+          13,
+          11
+        ],
+        "docks": [
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      "openings": 2,
+      "plans": 3,
+      "cutoff": 6,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 0
+    },
+    {
+      "c": {
+        "needs": [
+          8,
+          9,
+          9
+        ],
+        "docks": [
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        2,
+        5,
+        0,
+        1,
+        2,
+        4
+      ],
+      "openings": 4,
+      "plans": 13,
+      "cutoff": 4,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 2
+    },
+    {
+      "c": {
+        "needs": [
+          12,
+          10,
+          5
+        ],
+        "docks": [
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        2,
+        2,
+        0,
+        3,
+        3,
+        2
+      ],
+      "openings": 6,
+      "plans": 10,
+      "cutoff": 5,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 14
+    },
+    {
+      "c": {
+        "needs": [
+          7,
+          6,
+          16
+        ],
+        "docks": [
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 4
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        4,
+        5,
+        4,
+        0,
+        4,
+        2
+      ],
+      "openings": 4,
+      "plans": 8,
+      "cutoff": 6,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 1
+    },
+    {
+      "c": {
+        "needs": [
+          7,
+          11,
+          11
+        ],
+        "docks": [
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        0,
+        5,
+        2,
+        1,
+        2,
+        3
+      ],
+      "openings": 2,
+      "plans": 6,
+      "cutoff": 4,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 3
+    },
+    {
+      "c": {
+        "needs": [
+          8,
+          5,
+          15
+        ],
+        "docks": [
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        1,
+        3,
+        5,
+        2,
+        2,
+        4
+      ],
+      "openings": 2,
+      "plans": 3,
+      "cutoff": 6,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 1
+    },
+    {
+      "c": {
+        "needs": [
+          18,
+          5,
+          5
+        ],
+        "docks": [
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 2,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 0,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        5,
+        0,
+        4,
+        4,
+        3,
+        0
+      ],
+      "openings": 3,
+      "plans": 5,
+      "cutoff": 4,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 2
+    },
+    {
+      "c": {
+        "needs": [
+          5,
+          18,
+          6
+        ],
+        "docks": [
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 5,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        2,
+        5,
+        1,
+        3,
+        3,
+        0
+      ],
+      "openings": 3,
+      "plans": 5,
+      "cutoff": 4,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 11
+    },
+    {
+      "c": {
+        "needs": [
+          7,
+          15,
+          7
+        ],
+        "docks": [
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 1
+              },
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 1,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 1,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 4
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 0,
+                "size": 4
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 2
+              },
+              {
+                "job": 2,
+                "size": 1
+              }
+            ]
+          },
+          {
+            "capacity": 6,
+            "parties": [
+              {
+                "job": 2,
+                "size": 4
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 1
+              },
+              {
+                "job": 2,
+                "size": 3
+              }
+            ]
+          },
+          {
+            "capacity": 4,
+            "parties": [
+              {
+                "job": 2,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 2
+              },
+              {
+                "job": 1,
+                "size": 3
+              },
+              {
+                "job": 0,
+                "size": 4
+              }
+            ]
+          }
+        ]
+      },
+      "path": [
+        1,
+        1,
+        3,
+        2,
+        0,
+        3
+      ],
+      "openings": 2,
+      "plans": 4,
+      "cutoff": 6,
+      "greedy": 0,
+      "two": 0,
+      "tactical": 0,
+      "first": 0,
+      "random": 5
+    }
+  ]
+}

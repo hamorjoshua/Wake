@@ -30,6 +30,18 @@ const wins = [
   [1, 1, 3, 4, 5, 5],
   [5, 4, 5, 1, 4, 5],
   [4, 1, 5, 4, 3, 3],
+  [5, 3, 1, 4, 2, 0],
+  [2, 5, 4, 0, 4, 0],
+  [0, 3, 4, 1, 5, 4],
+  [2, 1, 0, 0, 2, 1],
+  [2, 5, 0, 1, 2, 4],
+  [2, 2, 0, 3, 3, 2],
+  [4, 5, 4, 0, 4, 2],
+  [0, 5, 2, 1, 2, 3],
+  [1, 3, 5, 2, 2, 4],
+  [5, 0, 4, 4, 3, 0],
+  [2, 5, 1, 3, 3, 0],
+  [1, 1, 3, 2, 0, 3],
 ]
 // A greedy player takes the highest immediate value, breaking ties in menu order.
 function value(s: State, a: number) {
@@ -65,10 +77,10 @@ function verify(c: Scenario, path: number[], outcome: 'won' | 'lost') {
   assert.deepEqual(legal(s), [])
   assert.throws(() => apply(s, 0))
 }
-test('24 distinct challenges and winning routes', () => {
-  assert.equal(cases.length, 24)
-  assert.equal(new Set(cases.map((c) => JSON.stringify(c))).size, 24)
-  assert.equal(new Set(wins.map((p) => p.join())).size, 24)
+test('36 distinct challenges and winning routes', () => {
+  assert.equal(cases.length, 36)
+  assert.equal(new Set(cases.map((c) => JSON.stringify(c))).size, 36)
+  assert.equal(new Set(wins.map((p) => p.join())).size, 36)
   cases.forEach((c, i) => verify(c, wins[i]!, 'won'))
 })
 test('immediate reward routes fail in each challenge', () => {

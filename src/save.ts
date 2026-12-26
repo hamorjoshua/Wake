@@ -38,6 +38,10 @@ const outcomes = ['lost', 'won', 'abandoned']
 export function restore(raw: string | null): Save {
   if (!raw) return empty()
   const data: Save = JSON.parse(raw)
+  // Chapters only append new entries. Keep in-progress routes, history and ratings.
+  if (Array.isArray(data?.records) && data.records.length === 24) {
+    data.records.push(...empty().records.slice(24))
+  }
   if (
     typeof data.tutorial !== 'boolean' ||
     !count(data.index) ||

@@ -26,3 +26,14 @@ test('corrupt or illegal commands cannot resume a case', () => {
   const bad = { ...d, records: d.records.map((r) => ({ ...r, path: [-99] })) }
   assert.throws(() => restore(JSON.stringify(bad)))
 })
+
+test('the 24-case edition resumes with blank slots for the new chapter', () => {
+  const old = empty()
+  old.records.length = 24
+  old.index = 23
+  old.records[23]!.path = [legal(initial(cases[23]!))[0]!]
+  const next = restore(JSON.stringify(old))
+  assert.equal(next.records.length, cases.length)
+  assert.deepEqual(next.records.slice(0, 24), old.records)
+  assert.deepEqual(next.records.slice(24), empty().records.slice(24))
+})
